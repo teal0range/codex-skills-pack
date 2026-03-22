@@ -18,6 +18,9 @@ Snapshot of non-system Codex skills copied from `login002:~/.codex/skills`.
 
 All exported skills live under [`skills/`](./skills).
 
+The remote `~/autoresearch/AGENTS.md` snapshot is stored at
+[`autoresearch/AGENTS.md`](./autoresearch/AGENTS.md).
+
 Current skill directories:
 
 - `abiflow-vasp-wannier`
